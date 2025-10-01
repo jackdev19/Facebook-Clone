@@ -1,0 +1,31 @@
+body {
+    background-color: #f2f4f7
+}
+
+.page-title {
+    color: #0766ff;
+    font-size: 62px;
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: -15px;
+    font-family: SFProDisplay-Regular, Helvetica, Arial, sans-serif;
+}
+
+.title-motto {
+    text-align: center;
+    color: black;
+    font-size: 22px;
+    margin-bottom: -15px;
+    font-family: SFProDisplay-Regular, Helvetica, Arial, sans-serif;
+}
+.title-motto2 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 22px;
+    font-family: SFProDisplay-Regular, Helvetica, Arial, sans-serif;
+}
+
+.container {
+    border: 1px;
+    border-radius: 25px;
+}
